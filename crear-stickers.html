@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear stickers | StickArt</title>
+    <meta name="description" content="Diseñá tu propio sticker: elegí forma, colores y texto, y descargalo en PNG.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=shopping_cart" />
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" type="image/png" href="img/logo Stick (1).png">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="nav-header">
+            <a href="index.html" class="logo"></a>
+              <div class="contenedor">
+    <img src="img/logo Stick (1).png" alt="40" width="200"> 
+             </div>
+            <button id="btnmenu" class="btn-menu" type="button" aria-label="Abrir menú">☰</button>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="crear-stickers.html">Crear stickers</a></li>
+                    <li><a href="historial.html">Mis compras</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="ingresar.html">Ingresar</a></li>
+                </ul>
+            </nav>
+            <a href="carrito.html" class="cart-link" aria-label="Ir al carrito">
+                <span class="material-symbols-rounded">shopping_cart</span>
+                <span id="contadorcarrito">0</span>
+            </a>
+        </div>
+    </header>
+    <section class="titulo-seccion">
+        <span class="etiqueta">Taller</span>
+        <h1>Creá tu sticker</h1>
+        <p>Elegí el dibujo, escribí tu frase y descargalo en PNG.</p>
+    </section>
+    <main class="sticker-maker">
+        <section class="sticker-controls">
+            <label for="tipoSticker">Tipo de sticker</label>
+            <select id="tipoSticker">
+                <option value="🐱">Sticker gatito</option>
+                <option value="🐶">Sticker perrito</option>
+                <option value="☁️">Sticker nube</option>
+                <option value="🌈">Vinilo común</option>
+                <option value="✨">Vinilo transparente</option>
+                <option value="🌟">Sticker tornasolado</option>
+                <option value="💗">Sticker transparente</option>
+            </select>
+
+            <label for="textoSticker">Texto del diseño</label>
+            <input id="textoSticker" type="text" maxlength="24" placeholder="Escribí una frase..." value="Mi sticker">
+
+            <label for="colorFondo">Color de fondo</label>
+            <div class="color-options">
+                <button type="button" class="color-option selected" data-color="#fff0f3" style="background:#fff0f3" aria-label="Rosa"></button>
+                <button type="button" class="color-option" data-color="#e8e1ff" style="background:#e8e1ff" aria-label="Lila"></button>
+                <button type="button" class="color-option" data-color="#d9f2e6" style="background:#d9f2e6" aria-label="Verde menta"></button>
+                <button type="button" class="color-option" data-color="#ffe7b0" style="background:#ffe7b0" aria-label="Amarillo"></button>
+                <button type="button" class="color-option" data-color="#ffffff" style="background:#ffffff" aria-label="Blanco"></button>
+            </div>
+
+            <label for="colorTexto">Color del texto</label>
+            <input id="colorTexto" type="color" value="#252238">
+
+            <label for="estiloSticker">Estilo</label>
+            <select id="estiloSticker">
+                <option value="redondo">Redondeado</option>
+                <option value="circular">Circular</option>
+                <option value="cuadrado">Cuadrado</option>
+            </select>
+
+            <button id="actualizarSticker" type="button" class="maker-button">Actualizar diseño</button>
+            <button id="descargarSticker" type="button" class="maker-button maker-secondary">Descargar PNG</button>
+            <p class="maker-note">Tu diseño se genera en esta página y se descarga como imagen PNG.</p>
+        </section>
+
+        <section class="sticker-preview">
+            <span class="preview-label">Vista previa</span>
+            <canvas id="canvasSticker" width="600" height="600" aria-label="Vista previa de tu sticker"></canvas>
+        </section>
+    </main>
+    <footer class="pie">
+        <div>
+            <p class="logo">StickArt<span>✦</span></p>
+            <p>Stickers con personalidad, hechos en Buenos Aires.</p>
+        </div>
+ 
+    </footer>
+    <script type="module" src="./crear-stickers.js"></script>
+</body>
+</html>
