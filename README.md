@@ -1,4 +1,4 @@
-# Descarrilando ✦ Tienda de stickers
+# StickArt ✦ Tienda de stickers
 
 Carrito de compras hecho con **HTML, CSS y JavaScript puro**. Los productos (stickers) se cargan desde **Firebase Firestore**, el carrito se guarda en **localStorage** y el sitio se publica en **Vercel**.
 
